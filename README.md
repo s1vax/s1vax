@@ -122,7 +122,11 @@ I fight for the users
   <a href="https://www.linkedin.com/in/maximiliano-rodriguez-arg/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-
+<div align="left">
+  <a href="" target="_blank">
+    <img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=email&logoColor=white" alt="email"/>
+  </a>
+  
 <img align="right" alt="Linux" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" style="padding-right:10px;" />
 <img align="right" alt="VSCode" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" style="padding-right:10px;" />
 <img align="right" alt="GitHub" width="30px" src="https://skillicons.dev/icons?i=github&theme=dark" style="padding-right:10px;" />
