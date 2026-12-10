@@ -21,15 +21,15 @@
  ### 👥 Communities I lead in San Luis, Argentina
 
 <div align="center">
- <a href="https://ekogroupsanluis.my.canva.site" target="_blank">
+ <a href="https://profile.hackthebox.com/profile/019c3f7a-fa45-7265-a9f7-7704d10d0701?utm_medium=copy_url" target="_blank">
   <img src="https://img.shields.io/badge/Hack the Box-00AD1A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-   <a href="https://ekogroupsanluis.my.canva.site" target="_blank">
+   <a href="https://ekogroupsl.ar" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-B59D04?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://ekogroupsanluis.my.canva.site" target="_blank">
+<a href="https://ekogroupsl.ar" target="_blank">
   <img src="https://img.shields.io/badge/EkoParty-A30000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
@@ -37,7 +37,7 @@
   <img src="https://img.shields.io/badge/IEEE-003169?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-   <a href="https://ekogroupsanluis.my.canva.site" target="_blank"> 
+   <a href="https://ekogroupsl.ar" target="_blank"> 
       <img src="https://img.shields.io/badge/Microsoft-03A69E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
