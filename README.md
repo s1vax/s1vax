@@ -122,7 +122,6 @@ I fight for the users
   <a href="https://www.linkedin.com/in/maximiliano-rodriguez-arg/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-<div align="left">
   <a href="" target="_blank">
     <img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=email&logoColor=white" alt="email"/>
   </a>
