@@ -142,8 +142,9 @@ I fight for the users
 
   
 <img align="right" alt="Linux" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" style="padding-right:10px;" />
-<img align="right" alt="VSCode" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" style="padding-right:10px;" />
-<img align="right" alt="GitHub" width="30px" src="https://skillicons.dev/icons?i=github&theme=dark" style="padding-right:10px;" />
+
+
+<!-- <img align="right" alt="VSCode" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" style="padding-right:10px;" />
 <img align="right" alt="Arduino" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original-wordmark.svg" style="padding-right:10px;" />
 <img align="right" alt="Raspberry" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" style="padding-right:10px;" />
 <img align="right" alt="ESP32" width="30px" src="https://github.com/user-attachments/assets/ce5f1449-19e2-433a-9c00-0b91b3a66a69" style="padding-right:10px;" />
@@ -157,7 +158,7 @@ I fight for the users
 <img align="right" alt="SeedStudio" width="30px" src="https://github.com/user-attachments/assets/41817d31-fdc7-4bb5-9c05-9b19986ea40d" style="padding-right:10px;" />
 <img align="right" alt="SeedStudio" width="30px" src="https://github.com/user-attachments/assets/cbd1cad2-57c4-418d-ba14-d3c86ad762aa" style="padding-right:10px;" />
 
-
+-->
 
 
 <div align="center">
