@@ -56,6 +56,17 @@ Languages
 ![C++](https://img.shields.io/badge/c++-156AAD?style=for-the-badge&logo=C++&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-156AAD?style=for-the-badge&logo=python&logoColor=white)
 ![Ladder](https://img.shields.io/badge/Ladder-156AAD?style=for-the-badge&logo=ladder&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-156AAD?style=for-the-badge&logo=html&logoColor=white)
+
+
+Cybersecurity, Cloud, Servers & Networks
+
+![Wazuh](https://img.shields.io/badge/Wazuh-8A3D00?style=for-the-badge&logo=vhdl&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-8A3D00?style=for-the-badge&logo=verilog&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-8A3D00?style=for-the-badge&logo=&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-8A3D00?style=for-the-badge&logo=verilog&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-8A3D00?style=for-the-badge&logo=verilog&logoColor=white)
+![Windows & Linux Server](https://img.shields.io/badge/Windows_&_Linux_Server-8A3D00?style=for-the-badge&logo=verilog&logoColor=white)
 
 
 Electronics Software 
@@ -122,9 +133,13 @@ I fight for the users
   <a href="https://www.linkedin.com/in/maximiliano-rodriguez-arg/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+     <a href="https://s1vax.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio (CV)-FFFFFF?style=for-the-badge&logo=email&logoColor=white" alt="email"/>
+  </a>
   <a href="" target="_blank">
     <img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=email&logoColor=white" alt="email"/>
   </a>
+
   
 <img align="right" alt="Linux" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" style="padding-right:10px;" />
 <img align="right" alt="VSCode" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" style="padding-right:10px;" />
